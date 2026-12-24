@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#fffbf8" />
+    <title>PregnancyHealth</title>
+    <link rel="icon" href="assets/lotus.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <a class="brand" href="./"
+          ><img src="assets/lotus.svg" alt="" />PregnancyHealth</a
+        >
+        <nav aria-label="Main menu">
+          <button data-action="today" aria-current="page">
+            <i data-icon="house"></i>Today
+          </button>
+          <button data-action="exercises">
+            <i data-icon="flower-2"></i>Exercises
+          </button>
+          <button data-action="progress">
+            <i data-icon="chart-no-axes-column"></i>Progress
+          </button>
+          <button data-action="reminders">
+            <i data-icon="bell"></i>Reminders
+          </button>
+        </nav>
+        <button class="settings" data-action="settings" aria-label="Settings">
+          <i data-icon="settings"></i>
+        </button>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="intro">
+        <h1 id="greeting"></h1>
+        <div class="date">
+          <i data-icon="calendar-days"></i><span id="date"></span>
+        </div>
+      </div>
+      <section class="hero">
+        <div class="eyebrow"><i data-icon="flower-2"></i>Guided exercise</div>
+        <h2>Pelvic floor exercises</h2>
+        <p>Follow the rhythm to gently squeeze and relax.</p>
+        <div class="stats">
+          <span><i data-icon="clock-3"></i>1 min</span>
+          <span><i data-icon="repeat-2"></i>10 reps</span>
+          <span><i data-icon="star"></i>+20 XP</span>
+        </div>
+        <div class="actions">
+          <button class="primary" data-action="start">
+            <i data-icon="play"></i>Start session
+          </button>
+          <button data-action="help">
+            <i data-icon="circle-help"></i>How to do it
+          </button>
+        </div>
+      </section>
+      <div class="cards">
+        <button class="card" data-action="goal">
+          <span class="heading"
+            ><i data-icon="target"></i>Daily goal<i data-icon="pencil"></i
+          ></span>
+          <span class="body">
+            <span class="ring"><i data-icon="heart"></i></span>
+            <span
+              ><strong id="count"></strong><span id="encourage"></span
+            ></span>
+          </span>
+        </button>
+        <button class="card" data-action="progress">
+          <span class="heading"
+            ><i data-icon="trophy"></i>Your level<i
+              data-icon="chevron-right"
+            ></i
+          ></span>
+          <span class="body">
+            <img class="badge" src="assets/seedling.svg" alt="" />
+            <span id="level"></span>
+          </span>
+        </button>
+        <button class="card" data-action="reminders">
+          <span class="heading"
+            ><i data-icon="bell"></i>Reminders<i data-icon="chevron-right"></i
+          ></span>
+          <span id="schedule"></span>
+        </button>
+      </div>
+      <div class="reference">
+        <i data-icon="book-open"></i>Exercise guidance from
+        <a
+          href="https://medlineplus.gov/ency/patientinstructions/000141.htm"
+          target="_blank"
+          rel="noopener noreferrer"
+          >MedlinePlus<i data-icon="arrow-up-right"></i
+        ></a>
+      </div>
+      <p id="storage-warning" role="status" hidden>
+        Browser storage unavailable. Changes will only last until you reload.
+      </p>
+    </main>
+    <dialog aria-labelledby="title">
+      <button class="close" data-action="close" aria-label="Close">
+        <i data-icon="x"></i>
+      </button>
+      <div id="panel"></div>
+    </dialog>
+    <aside id="notice" hidden aria-live="polite">
+      <button data-action="practice">
+        Time for your practice. <b>Start session</b>
+      </button>
+      <button data-action="dismiss" aria-label="Dismiss">
+        <i data-icon="x"></i>
+      </button>
+    </aside>
+  </body>
+</html>
